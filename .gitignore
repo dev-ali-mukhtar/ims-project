@@ -1,0 +1,19 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Database
+backend/iam.db
+backend/iam.db-bak
+
+# Logs
+backend/server.out
+backend/server.err
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
